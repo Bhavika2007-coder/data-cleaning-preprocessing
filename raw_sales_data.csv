@@ -1,0 +1,12 @@
+order_id,customer_name,city,order_date,product,quantity,price,email
+101,Aarav Shah,Mumbai,2026-01-05,Laptop,1,55000,aarav@gmail.com
+102, priya nair ,pune,2026-01-07,Mouse,2,500,priya@gmail.com
+103,Rohan Das,MUMBAI,07/01/2026,Keyboard,,1200,rohan@gmail.com
+104,Sneha Patil,Bombay,2026-01-09,Monitor,1,"₹9,500",sneha@gmail.com
+104,Sneha Patil,Bombay,2026-01-09,Monitor,1,"₹9,500",sneha@gmail.com
+105,,Thane,2026-01-10,Laptop,1,55000,
+106,Kabir Khan,thane ,not available,mouse,-3,500,kabir@gmail.com
+107,Meera Iyer,,2026-01-14,Keyboard,2,,meera@gmail.com
+108,Aditya Rao,Pune,15/01/2026,MONITOR,two,9500,aditya[at]gmail.com
+102, priya nair ,pune,2026-01-07,Mouse,2,500,priya@gmail.com
+109,Isha Gupta,Mumbai,2026-01-18,Laptop,1,55000,isha@gmail.com

@@ -1,0 +1,10 @@
+order_id,customer_name,city,order_date,product,quantity,price,email,total_amount,month
+101,Aarav Shah,Mumbai,2026-01-05,Laptop,1,55000.0,aarav@gmail.com,55000.0,January
+102,Priya Nair,Pune,2026-01-07,Mouse,2,500.0,priya@gmail.com,1000.0,January
+103,Rohan Das,Mumbai,2026-01-07,Keyboard,1,1200.0,rohan@gmail.com,1200.0,January
+104,Sneha Patil,Mumbai,2026-01-09,Monitor,1,9500.0,sneha@gmail.com,9500.0,January
+105,Unknown,Thane,2026-01-10,Laptop,1,55000.0,Not Provided,55000.0,January
+106,Kabir Khan,Thane,,Mouse,1,500.0,kabir@gmail.com,500.0,
+107,Meera Iyer,Unknown,2026-01-14,Keyboard,2,1200.0,meera@gmail.com,2400.0,January
+108,Aditya Rao,Pune,2026-01-15,Monitor,1,9500.0,Not Provided,9500.0,January
+109,Isha Gupta,Mumbai,2026-01-18,Laptop,1,55000.0,isha@gmail.com,55000.0,January
